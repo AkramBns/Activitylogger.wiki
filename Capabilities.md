@@ -5,7 +5,7 @@ Adding a new activities category is possible from the GUI. Adding categories is 
 
 ## To add new element
 
-**URL**     : baseURL + '/element/{categoryName}/insert'
+**URL**     : baseURL + '/element/{categoryName}/insert'   
 **Method** : POST
 **URL Parameters :** 
 categoryName : name of the category to which the element has to be added.
